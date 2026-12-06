@@ -48,6 +48,5 @@ public class Main {
         MusicUser user = new MusicUser("user@gmail.com", "Alex", "premium");
         System.out.println("User toString: " + user);
 
-        System.out.println("\n ALL LAB 2 TESTS PASSED SUCCESSFULLY!");
     }
 }
