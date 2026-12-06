@@ -6,6 +6,7 @@ import org.junit.jupiter.api.Test;
 import ua.music.model.Album;
 import ua.music.model.Artist;
 import ua.music.model.MusicGenre;
+import ua.music.model.MusicUser;
 
 import java.time.LocalDate;
 import java.util.List;
@@ -120,7 +121,7 @@ class GenericRepositoryTest {
     void add_nullItemOrBlankIdentity_throwsIllegalArgumentException() {
         assertThrows(IllegalArgumentException.class, () -> artistRepository.add(null));
 
-        Artist blankIdArtist = new Artist("   ", "Blank ID", "UK", 2000);
-        assertThrows(IllegalArgumentException.class, () -> artistRepository.add(blankIdArtist));
+        GenericRepository<String> blankIdRepo = new GenericRepository<>(String.class, s -> s);
+        assertThrows(IllegalArgumentException.class, () -> blankIdRepo.add("   "));
     }
 }
