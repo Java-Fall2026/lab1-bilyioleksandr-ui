@@ -2,16 +2,16 @@ package ua.music.repository;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import ua.music.repository.IdentityExtractor;
 
 import java.util.Collection;
+import java.util.Comparator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Optional;
+import java.util.stream.Stream;
 
-/**Generic in-memory repository keyed by entity identity. */
 public class GenericRepository<T> {
     private static final Logger log = LoggerFactory.getLogger(GenericRepository.class);
 
@@ -87,14 +87,49 @@ public class GenericRepository<T> {
     }
 
     public List<T> findAll() {
-        // Return an immutable copy so callers cannot mutate internal repository state.
         List<T> snapshot = List.copyOf(storage.values());
         log.info("Returned {} item(s) from findAll for {}", snapshot.size(), type.getSimpleName());
         return snapshot;
     }
 
+    public List<T> findAllSorted(Comparator<? super T> comparator) {
+        Objects.requireNonNull(comparator, "Comparator must not be null");
+        List<T> sorted = storage.values().stream()
+                .sorted(comparator)
+                .toList();
+        log.info("Sorted {} item(s) for {} using custom comparator", sorted.size(), type.getSimpleName());
+        return sorted;
+    }
+
+    public List<T> findAllSortedByIdentity(SortOrder order) {
+        Objects.requireNonNull(order, "SortOrder must not be null");
+        Comparator<String> keyComparator = order == SortOrder.DESC
+                ? Comparator.<String>naturalOrder().reversed()
+                : Comparator.naturalOrder();
+
+        List<T> sorted = storage.entrySet().stream()
+                .sorted(Map.Entry.comparingByKey(keyComparator))
+                .map(Map.Entry::getValue)
+                .toList();
+        log.info("Sorted {} item(s) for {} by identity ({})", sorted.size(), type.getSimpleName(), order);
+        return sorted;
+    }
+
+    public Stream<T> stream() {
+        log.debug("Opened stream for {} with {} item(s)", type.getSimpleName(), storage.size());
+        return storage.values().stream();
+    }
+
     public int size() {
         return storage.size();
+    }
+
+    public Class<T> getType() {
+        return type;
+    }
+
+    public IdentityExtractor<T> getExtractor() {
+        return extractor;
     }
 
     private String extractAndValidateIdentity(T item) {

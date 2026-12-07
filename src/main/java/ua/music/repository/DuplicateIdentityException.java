@@ -1,6 +1,5 @@
 package ua.music.repository;
 
-/** Thrown when adding an entity with an identity that already exists. */
 public class DuplicateIdentityException extends IllegalStateException {
 
     private final String identity;
