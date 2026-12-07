@@ -1,0 +1,98 @@
+[
+  {
+    "artistCode": "ART-001",
+    "stageName": "Okean Elzy",
+    "country": "Ukraine",
+    "debutYear": 1994
+  },
+  {
+    "artistCode": "ART-002",
+    "stageName": "DakhaBrakha",
+    "country": "Ukraine",
+    "debutYear": 2004
+  },
+  {
+    "artistCode": "ART-003",
+    "stageName": "Radiohead",
+    "country": "United Kingdom",
+    "debutYear": 1985
+  },
+  {
+    "artistCode": "ART-004",
+    "stageName": "Daft Punk",
+    "country": "France",
+    "debutYear": 1993
+  },
+  {
+    "artistCode": "ART-005",
+    "stageName": "Miles Davis",
+    "country": "United States",
+    "debutYear": 1944
+  },
+  {
+    "artistCode": "ART-006",
+    "stageName": "Go_A",
+    "country": "Ukraine",
+    "debutYear": 2012
+  },
+  {
+    "artistCode": "ART-007",
+    "stageName": "Bjork",
+    "country": "Iceland",
+    "debutYear": 1977
+  },
+  {
+    "artistCode": "ART-008",
+    "stageName": "Massive Attack",
+    "country": "United Kingdom",
+    "debutYear": 1988
+  },
+  {
+    "artistCode": "ART-009",
+    "stageName": "Onuka",
+    "country": "Ukraine",
+    "debutYear": 2013
+  },
+  {
+    "artistCode": "ART-010",
+    "stageName": "Herbie Hancock",
+    "country": "United States",
+    "debutYear": 1960
+  },
+  {
+    "artistCode": "ART-011",
+    "stageName": "Stromae",
+    "country": "Belgium",
+    "debutYear": 2000
+  },
+  {
+    "artistCode": "ART-012",
+    "stageName": "The Cure",
+    "country": "United Kingdom",
+    "debutYear": 1976
+  },
+  {
+    "artistCode": "ART-001",
+    "stageName": "Okean Elzy",
+    "country": "Ukraine",
+    "debutYear": 1994
+  },
+  {
+    "artistCode": "",
+    "stageName": "Broken Code Artist",
+    "country": "Ukraine",
+    "debutYear": 2015
+  },
+  {
+    "artistCode": "ART-014",
+    "stageName": "Early Debut Artist",
+    "country": "Poland",
+    "debutYear": 1850
+  },
+  {
+    "artistCode": "ART-015",
+    "stageName": "Future Debut Artist",
+    "country": "A",
+    "debutYear": 2030
+  }
+]

@@ -1,0 +1,144 @@
+- upcCode: "ALB-001"
+  title: "Gloria"
+  artist:
+    artistCode: "ART-001"
+    stageName: "Okean Elzy"
+    country: "Ukraine"
+    debutYear: 1994
+  genre: "ROCK"
+  releaseDate: "2005-05-16"
+- upcCode: "ALB-002"
+  title: "Alambari"
+  artist:
+    artistCode: "ART-002"
+    stageName: "DakhaBrakha"
+    country: "Ukraine"
+    debutYear: 2004
+  genre: "JAZZ"
+  releaseDate: "2020-03-10"
+- upcCode: "ALB-003"
+  title: "OK Computer"
+  artist:
+    artistCode: "ART-003"
+    stageName: "Radiohead"
+    country: "United Kingdom"
+    debutYear: 1985
+  genre: "ROCK"
+  releaseDate: "1997-05-21"
+- upcCode: "ALB-004"
+  title: "Discovery"
+  artist:
+    artistCode: "ART-004"
+    stageName: "Daft Punk"
+    country: "France"
+    debutYear: 1993
+  genre: "ELECTRONIC"
+  releaseDate: "2001-03-12"
+- upcCode: "ALB-005"
+  title: "Kind of Blue"
+  artist:
+    artistCode: "ART-005"
+    stageName: "Miles Davis"
+    country: "United States"
+    debutYear: 1944
+  genre: "JAZZ"
+  releaseDate: "1959-08-17"
+- upcCode: "ALB-006"
+  title: "Idhi My Nochi"
+  artist:
+    artistCode: "ART-006"
+    stageName: "Go_A"
+    country: "Ukraine"
+    debutYear: 2012
+  genre: "ELECTRONIC"
+  releaseDate: "2016-11-02"
+- upcCode: "ALB-007"
+  title: "Homogenic"
+  artist:
+    artistCode: "ART-007"
+    stageName: "Bjork"
+    country: "Iceland"
+    debutYear: 1977
+  genre: "ELECTRONIC"
+  releaseDate: "1997-09-22"
+- upcCode: "ALB-008"
+  title: "Mezzanine"
+  artist:
+    artistCode: "ART-008"
+    stageName: "Massive Attack"
+    country: "United Kingdom"
+    debutYear: 1988
+  genre: "ELECTRONIC"
+  releaseDate: "1998-04-20"
+- upcCode: "ALB-009"
+  title: "VIDLIK"
+  artist:
+    artistCode: "ART-009"
+    stageName: "Onuka"
+    country: "Ukraine"
+    debutYear: 2013
+  genre: "POP"
+  releaseDate: "2016-02-08"
+- upcCode: "ALB-010"
+  title: "Head Hunters"
+  artist:
+    artistCode: "ART-010"
+    stageName: "Herbie Hancock"
+    country: "United States"
+    debutYear: 1960
+  genre: "JAZZ"
+  releaseDate: "1973-10-26"
+- upcCode: "ALB-011"
+  title: "Racine Carree"
+  artist:
+    artistCode: "ART-011"
+    stageName: "Stromae"
+    country: "Belgium"
+    debutYear: 2000
+  genre: "POP"
+  releaseDate: "2013-08-16"
+- upcCode: "ALB-012"
+  title: "Disintegration"
+  artist:
+    artistCode: "ART-012"
+    stageName: "The Cure"
+    country: "United Kingdom"
+    debutYear: 1976
+  genre: "ROCK"
+  releaseDate: "1989-05-02"
+- upcCode: "ALB-001"
+  title: "Gloria"
+  artist:
+    artistCode: "ART-001"
+    stageName: "Okean Elzy"
+    country: "Ukraine"
+    debutYear: 1994
+  genre: "ROCK"
+  releaseDate: "2005-05-16"
+- upcCode: "ALB-013"
+  title: "   "
+  artist:
+    artistCode: "ART-001"
+    stageName: "Okean Elzy"
+    country: "Ukraine"
+    debutYear: 1994
+  genre: "ROCK"
+  releaseDate: "2010-01-15"
+- upcCode: "ALB-014"
+  title: "Future Album"
+  artist:
+    artistCode: "ART-002"
+    stageName: "DakhaBrakha"
+    country: "Ukraine"
+    debutYear: 2004
+  genre: "JAZZ"
+  releaseDate: "2030-05-01"
+- upcCode: "ALB-015"
+  title: "Before Debut Album"
+  artist:
+    artistCode: "ART-006"
+    stageName: "Go_A"
+    country: "Ukraine"
+    debutYear: 2012
+  genre: "ELECTRONIC"
+  releaseDate: "1990-06-15"
