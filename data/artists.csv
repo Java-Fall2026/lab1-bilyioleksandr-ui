@@ -1,0 +1,7 @@
+artistCode,stageName,country,debutYear
+ART-001,The Beatles,UK,1960
+ART-002,,UK,1970
+ART-003,Bad Year Band,USA,2050
+ART-004,Non Numeric Year,France,abcd
+ART-005,Daft Punk,France,1993
+ART-001,The Beatles Clone,UK,1960
