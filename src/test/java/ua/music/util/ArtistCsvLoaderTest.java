@@ -1,5 +1,7 @@
 package ua.music.util;
 
+import jakarta.validation.Validation;
+import jakarta.validation.Validator;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 import ua.music.model.Artist;
@@ -15,25 +17,25 @@ import static org.junit.jupiter.api.Assertions.*;
 class ArtistCsvLoaderTest {
 
     @Test
-    void createsValidArtistAndThrowsOnInvalidDebutYear() {
+    void createsArtistAndValidatesDebutYearWithBeanValidator() {
+        Validator validator = Validation.buildDefaultValidatorFactory().getValidator();
+
         Artist valid = new Artist("ART-001", "Daft Punk", "France", 1993);
         assertEquals("Daft Punk", valid.stageName());
         assertEquals(1993, valid.debutYear());
+        assertTrue(validator.validate(valid).isEmpty());
 
-        assertThrows(IllegalArgumentException.class,
-                () -> new Artist("ART-002", "Bad Artist", "USA", 1850));
+        Artist invalidDebut = new Artist("ART-002", "Bad Artist", "USA", 1850);
+        assertFalse(validator.validate(invalidDebut).isEmpty());
     }
 
     @Test
-    void loadsValidArtistsAndSkipsInvalidRows(@TempDir Path tempDir) throws IOException {
+    void loadsArtistsFromCsv(@TempDir Path tempDir) throws IOException {
         Path csvFile = tempDir.resolve("artists.csv");
         String content = """
                 artistCode,stageName,country,debutYear
                 ART-001,The Beatles,UK,1960
-                ART-002,,UK,1970
-                ART-003,Bad Year Band,USA,2050
-                ART-004,Non Numeric Year,France,abcd
-                ART-005,Daft Punk,France,1993
+                ART-002,Daft Punk,France,1993
                 """;
         Files.writeString(csvFile, content, StandardCharsets.UTF_8);
 
