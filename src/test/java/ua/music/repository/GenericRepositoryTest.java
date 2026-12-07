@@ -120,7 +120,7 @@ class GenericRepositoryTest {
     void add_nullItemOrBlankIdentity_throwsIllegalArgumentException() {
         assertThrows(IllegalArgumentException.class, () -> artistRepository.add(null));
 
-        Artist blankIdArtist = new Artist("   ", "Blank ID", "UK", 2000);
-        assertThrows(IllegalArgumentException.class, () -> artistRepository.add(blankIdArtist));
+        GenericRepository<String> repoWithBlankId = new GenericRepository<>(String.class, s -> "   ");
+        assertThrows(IllegalArgumentException.class, () -> repoWithBlankId.add("item"));
     }
 }

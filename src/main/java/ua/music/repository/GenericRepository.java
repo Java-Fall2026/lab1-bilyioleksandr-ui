@@ -87,7 +87,6 @@ public class GenericRepository<T> {
     }
 
     public List<T> findAll() {
-        // Return an immutable copy so callers cannot mutate internal repository state.
         List<T> snapshot = List.copyOf(storage.values());
         log.info("Returned {} item(s) from findAll for {}", snapshot.size(), type.getSimpleName());
         return snapshot;
